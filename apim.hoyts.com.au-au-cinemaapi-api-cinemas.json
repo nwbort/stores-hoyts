@@ -4,6 +4,7 @@
     "loyaltyCode": 88,
     "slug": "midland-gate",
     "name": "ACE HOYTS Midland Gate",
+    "parking": "Best parking is located right outside the cinema on the upper-level of Midland Gate Shopping Centre at 274 Great Eastern Highway. Turn into the shopping centre and take the first right at the roundabout to the upper-level parking. Parking is free for a maximum of 5 hours.",
     "thumbnailImage": "cinemas/acehoyts-midlandgate-landingpage-cards-1314x888.jpg",
     "features": [
       "LUX",
@@ -39,6 +40,7 @@
     "loyaltyCode": 91,
     "slug": "morley",
     "name": "ACE HOYTS Morley",
+    "parking": "Best parking entrance via Old Collier Road. 5 hour parking limit.",
     "thumbnailImage": "cinemas/morley-comingsoon-heroimage-card-1314x888-1.png",
     "features": [
       "D-BOX",
@@ -72,6 +74,7 @@
     "loyaltyCode": 90,
     "slug": "ace-rockingham",
     "name": "ACE HOYTS Rockingham",
+    "parking": "Best parking available at Rockingham Centre via Council Avenue.",
     "thumbnailImage": "cinemas/rockingham---site-image-edit.jpg",
     "features": [
       "LUX",
@@ -103,6 +106,7 @@
     "loyaltyCode": 81,
     "slug": "arndale",
     "name": "Arndale",
+    "parking": "Best parking in Armada Arndale Shopping Centre. No cost for parking.",
     "thumbnailImage": "cinemas/arndale-landing-page.jpg",
     "features": [
       "D-BOX",
@@ -137,6 +141,7 @@
     "loyaltyCode": 12,
     "slug": "bankstown",
     "name": "Bankstown",
+    "parking": "Best parking available at Bankstown Central Shopping Centre. No cost for parking.",
     "thumbnailImage": "cinemas/bankstown.jpg",
     "features": [
       "Daybeds",
@@ -167,6 +172,7 @@
     "loyaltyCode": 2,
     "slug": "belconnen",
     "name": "Belconnen",
+    "parking": "Best parking entrance via Lathlain Street near Fernwood Fitness. 2 hours free parking or 4 hours free parking upon validating parking ticket.",
     "thumbnailImage": "cinemas/belconnen-1.jpg",
     "features": [
       "D-BOX",
@@ -199,6 +205,7 @@
     "loyaltyCode": 48,
     "slug": "blacktown",
     "name": "Blacktown",
+    "parking": "Best parking entrance via Patrick Street. 3 hours free parking or 5 hours free parking upon validating parking ticket.",
     "thumbnailImage": "cinemas/blacktown-1.jpg",
     "features": [
       "IMAX",
@@ -234,6 +241,7 @@
     "loyaltyCode": 27,
     "slug": "broadmeadows",
     "name": "Broadmeadows",
+    "parking": "Best parking entrance via Pascoe Vale Road. 2 hours free parking in underground carpark or 4 hours free parking in other carparks.",
     "thumbnailImage": "cinemas/broadmeadows.jpg",
     "features": [
       "D-BOX",
@@ -267,6 +275,7 @@
     "loyaltyCode": 13,
     "slug": "broadway",
     "name": "Broadway",
+    "parking": "Best parking entrance via Bay Street or Smail Street. 2 hours free parking or 4 hours free upon validating parking ticket.",
     "thumbnailImage": "cinemas/broadway-1.jpeg",
     "features": [
       "LUX",
@@ -301,6 +310,7 @@
     "loyaltyCode": 84,
     "slug": "bunbury",
     "name": "Bunbury",
+    "parking": "Ticket parking available Located 250m from the cinema.",
     "thumbnailImage": "cinemas/bunburycinema-4000x3000.png",
     "features": [],
     "state": "WA",
@@ -327,6 +337,7 @@
     "loyaltyCode": 35,
     "slug": "carousel",
     "name": "Carousel",
+    "parking": "Best parking entrance via Grose Ave. 2 hours free parking or 4 hours free upon validating parking ticket.",
     "thumbnailImage": "cinemas/carousel.jpg",
     "features": [
       "LUX",
@@ -362,6 +373,7 @@
     "loyaltyCode": 28,
     "slug": "chadstone",
     "name": "Chadstone",
+    "parking": "Best parking entrance via Chapman Street for Car Park B. No cost or time limit on parking.",
     "thumbnailImage": "cinemas/chadstone.jpg",
     "features": [
       "LUX",
@@ -397,6 +409,7 @@
     "loyaltyCode": 14,
     "slug": "charlestown",
     "name": "Charlestown",
+    "parking": "Best parking entrance via Stuart Street. No cost for parking.",
     "thumbnailImage": "cinemas/charlestown.jpg",
     "features": [
       "D-BOX",
@@ -427,6 +440,7 @@
     "loyaltyCode": 15,
     "slug": "chatswood-mandarin",
     "name": "Chatswood Mandarin",
+    "parking": "Best parking entrance via Victor Street. 3 hours free parking upon validating parking ticket.",
     "thumbnailImage": "cinemas/chatswood-mandarin.jpg",
     "features": [
       "Daybeds",
@@ -457,6 +471,7 @@
     "loyaltyCode": 16,
     "slug": "chatswood-westfield",
     "name": "Chatswood Westfield",
+    "parking": "Best parking entrance via Albert Avenue. 3 hours free parking. Parking after 6pm free with departure before midnight.",
     "thumbnailImage": "cinemas/chatswood-westfield.jpg",
     "features": [
       "LUX",
@@ -491,6 +506,7 @@
     "loyaltyCode": 80,
     "slug": "cronulla",
     "name": "Cronulla",
+    "parking": "Best parking entrance via Croydon Street. 4 hours maximum free parking in council carpark.",
     "thumbnailImage": "cinemas/cronulla.jpg",
     "features": [
       "D-BOX",
@@ -522,6 +538,7 @@
     "loyaltyCode": 85,
     "slug": "currambine",
     "name": "Currambine",
+    "parking": "Free Parking available.",
     "thumbnailImage": "cinemas/request-5101-currambine-gold-lounge.png",
     "features": [
       "LUX",
@@ -556,6 +573,7 @@
     "loyaltyCode": 18,
     "slug": "eastgardens",
     "name": "Eastgardens",
+    "parking": "Best parking entrance via Bunnerong Road. 3 hours free parking or 4 hours free parking upon validating parking ticket.",
     "thumbnailImage": "cinemas/eastgardens.jpg",
     "features": [
       "D-BOX",
@@ -589,6 +607,7 @@
     "loyaltyCode": 43,
     "slug": "eastland",
     "name": "Eastland",
+    "parking": "Best parking entrance via Warrandyte Road, entrance East 7. 3 hours free parking or 4 hours free parking upon validating parking ticket.",
     "thumbnailImage": "cinemas/xtremescreen-side-p1016970.jpg",
     "features": [
       "LUX",
@@ -623,6 +642,7 @@
     "loyaltyCode": 23,
     "slug": "entertainment-quarter",
     "name": "Entertainment Quarter",
+    "parking": "Best parking entrance via Lang Road. 2 hours free parking or 3 hours free parking upon validating parking ticket.",
     "thumbnailImage": "cinemas/entertainment-quarter.jpg",
     "features": [
       "HOYTS APEX",
@@ -659,6 +679,7 @@
     "loyaltyCode": 19,
     "slug": "erina",
     "name": "Erina",
+    "parking": "Best parking entrance via Eastern Road or North South Road. No cost or time limit on parking.",
     "thumbnailImage": "cinemas/erina.jpg",
     "features": [
       "D-BOX",
@@ -693,6 +714,7 @@
     "loyaltyCode": 29,
     "slug": "forest-hill",
     "name": "Forest Hill",
+    "parking": "Best parking entrance via Canterbury Road. No cost or time limit on parking.",
     "thumbnailImage": "cinemas/forest-hill.jpg",
     "features": [
       "D-BOX",
@@ -723,6 +745,7 @@
     "loyaltyCode": 68,
     "slug": "frankston",
     "name": "Frankston",
+    "parking": "Best parking entrance via Thompson Street. Paid parking based on duration.",
     "thumbnailImage": "cinemas/frankston.jpg",
     "features": [
       "D-BOX",
@@ -756,6 +779,7 @@
     "loyaltyCode": 40,
     "slug": "garden-city",
     "name": "Garden City",
+    "parking": "Best parking entrance via Riseley Street. No cost or time limit on parking in Westfield parking.",
     "thumbnailImage": "cinemas/garden-city.jpg",
     "features": [
       "Xtremescreen",
@@ -786,6 +810,7 @@
     "loyaltyCode": 76,
     "slug": "green-hills",
     "name": "Green Hills",
+    "parking": "Best parking entrance via Molly Morgan Drive. Take the ramp from P5 Purple to P6 Green car park. No cost or time limit on parking.",
     "thumbnailImage": "cinemas/green-hills.jpg",
     "features": [
       "LUX",
@@ -821,6 +846,7 @@
     "loyaltyCode": 30,
     "slug": "greensborough",
     "name": "Greensborough",
+    "parking": "Best parking entrance via Main Street. 4 hours free parking (unless otherwise signed).",
     "thumbnailImage": "cinemas/greensborough.jpg",
     "features": [
       "D-BOX",
@@ -853,6 +879,7 @@
     "loyaltyCode": 31,
     "slug": "highpoint",
     "name": "Highpoint",
+    "parking": "Best parking entrance via Warrs Road. No cost for both all day and 4 hour free parking spots.",
     "thumbnailImage": "cinemas/highpoint.jpg",
     "features": [
       "HOYTS APEX",
@@ -889,6 +916,7 @@
     "loyaltyCode": 89,
     "slug": "ipswich",
     "name": "Ipswich",
+    "parking": "Nicholas Street Precinct carpark is accessible via Bremer Street. 3 hours free parking on Weekdays and free all day on Weekends.",
     "thumbnailImage": "cinemas/ipswich-website-treatcity-cards-updated.png",
     "features": [
       "D-BOX",
@@ -950,6 +978,7 @@
     "loyaltyCode": 82,
     "slug": "karrinyup",
     "name": "Karrinyup",
+    "parking": "Best parking entrance via Karrinyup Road (eastbound) or intersection of Karrinyup Road and Jeans Road (westbound). 4 hours free parking.",
     "thumbnailImage": "cinemas/karrinyup.jpg",
     "features": [
       "HOYTS APEX",
@@ -986,6 +1015,7 @@
     "loyaltyCode": 49,
     "slug": "melbourne-central",
     "name": "Melbourne Central",
+    "parking": "Best parking entrance via Lonsdale and La Trobe Streets. Discounted cost for 3 hours upon validating parking ticket at HOYTS.",
     "thumbnailImage": "cinemas/hoyts-ipswich-43-cinema-3.jpg",
     "features": [
       "HOYTS APEX",
@@ -1024,6 +1054,7 @@
     "loyaltyCode": 37,
     "slug": "millennium",
     "name": "Millennium",
+    "parking": "Best parking entrance via Collie Street for carpark. Paid parking based on duration.",
     "thumbnailImage": "cinemas/millennium.jpg",
     "features": [
       "Xtremescreen",
@@ -1055,6 +1086,7 @@
     "loyaltyCode": 21,
     "slug": "mt-druitt",
     "name": "Mt Druitt",
+    "parking": "Best parking entrances via Luxford Road or North Parade. 3 hours free parking or 4 hours free parking upon validating parking ticket.",
     "thumbnailImage": "cinemas/mt-druitt.jpg",
     "features": [
       "D-BOX",
@@ -1088,6 +1120,7 @@
     "loyaltyCode": 41,
     "slug": "northland",
     "name": "Northland",
+    "parking": "Best parking entrance via Murray Road or Wood Street. No cost or time limit on parking.",
     "thumbnailImage": "cinemas/northland.jpg",
     "features": [
       "D-BOX",
@@ -1120,6 +1153,7 @@
     "loyaltyCode": 33,
     "slug": "norwood",
     "name": "Norwood",
+    "parking": "Best parking entrance via George Street. 4 hours free parking upon validating parking ticket at HOYTS.",
     "thumbnailImage": "cinemas/norwood.jpg",
     "features": [
       "D-BOX",
@@ -1153,6 +1187,7 @@
     "loyaltyCode": 22,
     "slug": "penrith",
     "name": "Penrith",
+    "parking": "Best parking entrance via Jane Street. 2 hours free parking or 4 hours free for Westfield Plus members.",
     "thumbnailImage": "cinemas/pen-web.jpg",
     "features": [
       "Xtremescreen",
@@ -1183,6 +1218,7 @@
     "loyaltyCode": 69,
     "slug": "redcliffe",
     "name": "Redcliffe",
+    "parking": "Best parking entrance via Anzac Avenue. 3 hours free parking.",
     "thumbnailImage": "cinemas/20230525-090058.jpg",
     "features": [
       "Xtremescreen",
@@ -1214,6 +1250,7 @@
     "loyaltyCode": 45,
     "slug": "salisbury",
     "name": "Salisbury",
+    "parking": "Best parking via James Street and Gawler Street. Various free parking within close proximity.",
     "thumbnailImage": "cinemas/salisbury.jpg",
     "features": [
       "Xtremescreen",
@@ -1245,6 +1282,7 @@
     "loyaltyCode": 39,
     "slug": "southlands",
     "name": "Southlands",
+    "parking": "Best parking entrance via Burrendah Boulevard for upstairs carpark. 4 hours free parking.",
     "thumbnailImage": "cinemas/southlands.jpg",
     "features": [
       "Daybeds",
@@ -1275,6 +1313,7 @@
     "loyaltyCode": 70,
     "slug": "stafford",
     "name": "Stafford",
+    "parking": "Best parking entrance via Stafford Road. No cost or time limit on parking.",
     "thumbnailImage": "cinemas/stafford.jpg",
     "features": [
       "D-BOX",
@@ -1308,6 +1347,7 @@
     "loyaltyCode": 67,
     "slug": "sunnybank",
     "name": "Sunnybank",
+    "parking": "Best parking entrance via Mains Road and McCullough Street. No cost on parking.",
     "thumbnailImage": "cinemas/sunnybank-1.jpg",
     "features": [
       "D-BOX",
@@ -1341,6 +1381,7 @@
     "loyaltyCode": 34,
     "slug": "tea-tree-plaza",
     "name": "Tea Tree Plaza",
+    "parking": "Best parking entrances via North East Road or Resevoir Road. 5 hours free parking.",
     "thumbnailImage": "cinemas/microsoftteams-image-16.png",
     "features": [
       "LUX",
@@ -1375,6 +1416,7 @@
     "loyaltyCode": 77,
     "slug": "district-docklands",
     "name": "The District Docklands",
+    "parking": "Best parking entrances via Docklands Drive or Footscray Road. 90 mins free or 50% off parking fee upon validating parking ticket at HOYTS.",
     "thumbnailImage": "cinemas/district-docklands.jpg",
     "features": [
       "D-BOX",
@@ -1409,6 +1451,7 @@
     "loyaltyCode": 66,
     "slug": "tweed-city",
     "name": "Tweed City",
+    "parking": "Best parking entrance via Minjungbal Drive for basement parking. No cost or time limit on parking.",
     "thumbnailImage": "cinemas/tweed-city.jpg",
     "features": [
       "D-BOX",
@@ -1456,6 +1499,7 @@
     "loyaltyCode": 46,
     "slug": "victoria-gardens",
     "name": "Victoria Gardens",
+    "parking": "Best parking entrances via Victoria Street or Burnley Street. 4 hours free parking upon validating parking ticket.",
     "thumbnailImage": "cinemas/victoria-gardens.jpg",
     "features": [
       "LUX",
@@ -1488,6 +1532,7 @@
     "loyaltyCode": 26,
     "slug": "warrawong",
     "name": "Warrawong",
+    "parking": "Best parking entrance via Northcliffe Drive for undercover car park. No cost or time limit on parking.",
     "thumbnailImage": "cinemas/warrawong.jpg",
     "features": [
       "D-BOX",
@@ -1518,6 +1563,7 @@
     "loyaltyCode": 25,
     "slug": "warringah-mall",
     "name": "Warringah Mall",
+    "parking": "Best parking entrance via Old Pittwater Road. Parking after 6pm free with departure before midnight.",
     "thumbnailImage": "cinemas/wgh---foyer.jpg",
     "features": [
       "3D"
@@ -1546,6 +1592,7 @@
     "loyaltyCode": 86,
     "slug": "warwick",
     "name": "Warwick",
+    "parking": "5 hours free parking at Warwick Entertainment Complex and Warwick Grove’s western car park.",
     "thumbnailImage": "cinemas/request-5101-warwick-cinemax-recliner.png",
     "features": [
       "LUX",
@@ -1577,6 +1624,7 @@
     "loyaltyCode": 32,
     "slug": "watergardens",
     "name": "Watergardens",
+    "parking": "Best parking entrance via Melton Highway in undercover car park. No cost or timelimit on undercover parking area.",
     "thumbnailImage": "cinemas/watergardens.jpg",
     "features": [
       "D-BOX",
@@ -1610,6 +1658,7 @@
     "loyaltyCode": 24,
     "slug": "wetherill-park",
     "name": "Wetherill Park",
+    "parking": "Best parking entrance via Polding Street. 3 hours free parking or 4 hours free parking upon validating parking ticket.",
     "thumbnailImage": "cinemas/wetherill-park.jpg",
     "features": [
       "LUX",
@@ -1645,6 +1694,7 @@
     "loyaltyCode": 4,
     "slug": "woden",
     "name": "Woden",
+    "parking": "Best parking entrance via Bradley Street or Callam Street. 2 hours free parking or 3 hours free parking upon validating parking ticket.",
     "thumbnailImage": "cinemas/warrawong.jpg",
     "features": [
       "D-BOX",
