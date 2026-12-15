@@ -41,14 +41,15 @@
     "slug": "morley",
     "name": "ACE HOYTS Morley",
     "parking": "Best parking entrance via Old Collier Road. 5 hour parking limit.",
-    "thumbnailImage": "cinemas/morley-comingsoon-heroimage-card-1314x888-1.png",
+    "thumbnailImage": "cinemas/morley-nowopen-heroimage-card-1314x888.png",
     "features": [
       "D-BOX",
       "Xtremescreen",
       "XTRA",
       "Daybeds",
       "Standard with Lean-Back",
-      "Recliners"
+      "Recliners",
+      "Atmos"
     ],
     "state": "WA",
     "street": "Galleria Shopping Centre, Level 1, 284 Collier Rd",
